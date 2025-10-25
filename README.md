@@ -82,6 +82,10 @@ Les IPs correspondent → pas de détournement détecté
 - --
 
 
+# 🚀 Vider cache DNS
+
+# 🚀 Restaurer hosts file
+
 ## 🚀 Cas d'Usage
 
 ### Détection Malware DNS
@@ -95,10 +99,6 @@ Lors d'investigations, vérifier si DNS a été manipulé.
 
 - --
 
-
-# 🚀 Vider cache DNS
-
-# 🚀 Restaurer hosts file
 
 ## Environnement LAB-CONTROLLED
 
@@ -173,6 +173,14 @@ https://www.ayinedjimi-consultants.fr
 
 MIT License - Voir `LICENSE.txt`
 
+
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
 
 ---
 
