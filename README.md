@@ -65,6 +65,10 @@ go.bat
 - --
 
 
+# 🚀 Vider cache DNS
+
+# 🚀 Restaurer hosts file
+
 ## Interprétation Résultats
 
 ### ✓ OK - Cohérent
@@ -81,10 +85,6 @@ Les IPs correspondent → pas de détournement détecté
 
 - --
 
-
-# 🚀 Vider cache DNS
-
-# 🚀 Restaurer hosts file
 
 ## 🚀 Cas d'Usage
 
@@ -173,6 +173,14 @@ https://www.ayinedjimi-consultants.fr
 
 MIT License - Voir `LICENSE.txt`
 
+
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
 
 - --
 
