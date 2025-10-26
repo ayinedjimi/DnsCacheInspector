@@ -43,6 +43,10 @@ go.bat
 - --
 
 
+# 🚀 Vider cache DNS
+
+# 🚀 Restaurer hosts file
+
 ## 🚀 Utilisation
 
 1. **Lancer** : `DnsCacheInspector.exe`
@@ -64,10 +68,6 @@ go.bat
 
 - --
 
-
-# 🚀 Vider cache DNS
-
-# 🚀 Restaurer hosts file
 
 ## Interprétation Résultats
 
@@ -173,6 +173,14 @@ https://www.ayinedjimi-consultants.fr
 
 MIT License - Voir `LICENSE.txt`
 
+
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
 
 - --
 
