@@ -33,6 +33,10 @@ https://www.ayinedjimi-consultants.fr
 - --
 
 
+# 🚀 Vider cache DNS
+
+# 🚀 Restaurer hosts file
+
 ## Compilation
 
 ```bat
@@ -42,10 +46,6 @@ go.bat
 
 - --
 
-
-# 🚀 Vider cache DNS
-
-# 🚀 Restaurer hosts file
 
 ## 🚀 Utilisation
 
@@ -173,6 +173,14 @@ https://www.ayinedjimi-consultants.fr
 
 MIT License - Voir `LICENSE.txt`
 
+
+- --
+
+<div align="center">
+
+**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+
+</div>
 
 - --
 
