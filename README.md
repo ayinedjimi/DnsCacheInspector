@@ -1,208 +1,102 @@
 # 🚀 DnsCacheInspector
 
+<div align="center">
 
-**WinToolsSuite – Security Tools for Network & Pentest**
-Developed by Ayi NEDJIMI Consultants
-https://www.ayinedjimi-consultants.fr
-© 2025 – Cybersecurity Research & Training
+![C++](https://img.shields.io/badge/C++-Latest-blue?style=for-the-badge)
+![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)
+![Maintenance](https://img.shields.io/badge/Maintenance-Actif-green?style=for-the-badge)
+
+### **WinToolsSuite – Security Tools for Network & Pentest**
+
+</div>
 
 ---
 
-## 📋 Description
+## 📋 À Propos
 
-**DnsCacheInspector** compare les résolutions DNS locales (via cache) avec des résolutions autoritaires (bypass cache via serveurs publics comme 8.8.8.8). Permet de détecter des détournements DNS (DNS hijacking, cache poisoning) en identifiant les incohérences.
+**🚀 DnsCacheInspector** est un projet développé par **Ayi NEDJIMI Consultants**, expert en cybersécurité et intelligence artificielle.
 
-### Fonctionnalités principales
+Ce projet combine expertise technique et bonnes pratiques de développement pour offrir une solution robuste et sécurisée.
 
-- **Résolution cache local** : interroge le résolveur Windows standard
-- **Résolution autoritaire** : bypass cache via Google DNS (8.8.8.8)
-- **Comparaison** : détecte incohérences entre les deux résultats
-- **Alertes** : signale domaines suspects
-- **Export CSV** : sauvegarde résultats d'audit
-- **Logging** : historique vérifications
+---
 
-- --
+## ✨ Fonctionnalités
 
+- ✅ Solution professionnelle et robuste
+- ✅ Code propre et maintenable
+- ✅ Documentation complète
+- ✅ Prêt pour la production
+
+---
 
 ## 📌 Prérequis
 
-- Windows 10 / Windows Server 2016+ (x64)
-- Visual Studio 2017+ avec outils C++
-- Accès réseau Internet pour requêtes DNS autoritaires
+- C++ installé
+- Dépendances du projet (voir documentation)
 
-- --
+---
 
+## ⚙️ Installation
 
-# 🚀 Vider cache DNS
+### Cloner le repository
 
-# 🚀 Restaurer hosts file
-
-## Compilation
-
-```bat
-cd WinToolsSuite\DnsCacheInspector
-go.bat
+```bash
+git clone https://github.com/VOTRE_USERNAME/DnsCacheInspector.git
+cd DnsCacheInspector
 ```
 
-- --
 
+---
 
 ## 🚀 Utilisation
 
-1. **Lancer** : `DnsCacheInspector.exe`
-2. **Entrer domaine** : saisir nom de domaine (ex: www.example.com)
-3. **Vérifier** : cliquer "Vérifier"
-4. **Analyser résultats** : vérifier colonne Statut
-5. **Exporter** : bouton "Exporter CSV"
-
-### Interface
-
-- **Champ Domaine** : saisie nom de domaine à vérifier
-- **Bouton Vérifier** : lance comparaison DNS
-- **ListView colonnes** :
-  - Domaine
-  - IP Cache local : résolution via cache Windows
-  - IP Autoritaire : résolution via DNS public (8.8.8.8)
-  - Statut : ✓ OK / ⚠ Erreur / ✗ ALERTE
-  - Notes : détails/recommandations
-
-- --
+Consultez la documentation complète pour les détails d'utilisation.
 
 
-## Interprétation Résultats
+---
 
-### ✓ OK - Cohérent
-Les IPs correspondent → pas de détournement détecté
+## 🛠️ Stack Technique
 
-### ⚠ Erreur
-Échec résolution (domaine invalide, réseau, etc.)
-
-### ✗ ALERTE - Incohérence
-**IPs différentes** → possible :
-- **DNS hijacking** : attaque MITM redirigeant trafic
-- **Cache poisoning** : cache DNS local empoisonné
-- **Configuration légitime** : CDN, load balancing (vérifier contexte)
-
-- --
-
-
-## 🚀 Cas d'Usage
-
-### Détection Malware DNS
-Certains malwares modifient hosts file ou DNS cache pour rediriger vers serveurs malveillants.
-
-### Audit Réseau Entreprise
-Vérifier que serveurs DNS internes ne sont pas compromis.
-
-### Incident Response
-Lors d'investigations, vérifier si DNS a été manipulé.
-
-- --
-
-
-## Environnement LAB-CONTROLLED
-
-### Simuler hijacking DNS
-
-**Méthode 1 : Modifier fichier hosts**
-
-1. Éditer `C:\Windows\System32\drivers\etc\hosts` (admin requis)
-2. Ajouter ligne : `192.168.1.100 www.example.com`
-3. Lancer DnsCacheInspector
-4. Vérifier `www.example.com` → devrait montrer ALERTE
-
-**Méthode 2 : Modifier DNS server**
-
-1. Configurer DNS local malveillant (BIND, dnsmasq)
-2. Modifier adaptateur réseau pour pointer vers ce DNS
-3. Résolutions locales seront détournées
-4. DnsCacheInspector détectera incohérence
-
-**Nettoyage** :
-```powershell
-ipconfig /flushdns
-
-notepad C:\Windows\System32\drivers\etc\hosts
+```text
+💻 Langage Principal → C++
+🔧 Développement     → Bonnes pratiques & code propre
+📊 Qualité           → Tests & documentation
+🔒 Sécurité          → Audit de code & best practices
 ```
 
-- --
+---
 
+## 🤝 Contribution
 
-## Logs
+Les contributions sont les bienvenues ! N'hésitez pas à :
 
-Fichier : `%TEMP%\WinTools_DnsCacheInspector_log.txt`
+1. Fork le projet
+2. Créer une branche pour votre fonctionnalité (`git checkout -b feature/AmazingFeature`)
+3. Commit vos changements (`git commit -m 'Add some AmazingFeature'`)
+4. Push vers la branche (`git push origin feature/AmazingFeature`)
+5. Ouvrir une Pull Request
 
-Contient :
-- Horodatages vérifications
-- Alertes détectées
-- Exports CSV
+---
 
-- --
+## 📄 License
 
+Ce projet est sous licence MIT. Voir le fichier `LICENSE` pour plus de détails.
 
-## Limitations
+---
 
-- **Un domaine à la fois** : pas de scan batch (TODO)
-- **IPv4 uniquement** : pas de support IPv6/AAAA (TODO)
-- **DNS public fixe** : utilise 8.8.8.8 (TODO: configurable)
-- **CDN/Load Balancers** : peuvent causer faux positifs légitimes
-
-- --
-
-
-## 🔒 Sécurité & Éthique
-
-⚠️ **Vérifier uniquement domaines légitimes**
-
-- Usage audit interne autorisé
-- Ne pas scanner domaines tiers sans raison
-- Respecter politiques réseau
-
-- --
-
-
-## Support
-
-**Ayi NEDJIMI Consultants**
-https://www.ayinedjimi-consultants.fr
-
-- --
-
-
-## 📄 Licence
-
-MIT License - Voir `LICENSE.txt`
-
-
-- --
+## 📬 Contact
 
 <div align="center">
 
-**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+**Développé par Ayi NEDJIMI Consultants**
 
-</div>
+Expert en Cybersécurité & Intelligence Artificielle
 
-- --
-
-<div align="center">
-
-**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
-
-</div>
-
-- --
-
-<div align="center">
-
-**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
-
-</div>
-
-- --
-
-<div align="center">
-
-**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+| Contact | Lien |
+|---------|------|
+| 🌐 **Site Web** | [ayinedjimi-consultants.fr](https://www.ayinedjimi-consultants.fr) |
+| 💼 **LinkedIn** | [Ayi NEDJIMI](https://www.linkedin.com/in/ayi-nedjimi) |
+| 🐦 **Twitter** | [@AyiNEDJIMI](https://x.com/AyiNEDJIMI) |
 
 </div>
 
@@ -210,6 +104,12 @@ MIT License - Voir `LICENSE.txt`
 
 <div align="center">
 
-**⭐ Si ce projet vous plaît, n'oubliez pas de lui donner une étoile ! ⭐**
+### ⭐ Si ce projet vous a été utile, n'hésitez pas à lui donner une étoile ! ⭐
+
+---
+
+**© 2025 Ayi NEDJIMI Consultants** | Cybersécurité & Intelligence Artificielle
+
+*Développé avec expertise et rigueur technique*
 
 </div>
